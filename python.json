@@ -1,0 +1,82 @@
+{
+	"Polars pl.col": {
+		"prefix": "pc",
+		"body": [
+			"pl.col(\"$1\")"
+		],
+		"description": "Wstawia pl.col()"
+	},
+	"Polars with_columns": {
+		"prefix": "wc",
+		"body": [
+			".with_columns(",
+			"    $1",
+			")"
+		],
+		"description": "Wstawia .with_columns()"
+	},
+	"Polars select": {
+		"prefix": "sc",
+		"body": [
+			".select(",
+			"    $1",
+			")"
+		],
+		"description": "Wstawia .select()"
+	},
+	"Polars alias": {
+		"prefix": "ac",
+		"body": [
+			".alias(\"$1\")"
+		],
+		"description": "Wstawia .alias()"
+	},
+	"Polars filter": {
+		"prefix": "fc",
+		"body": [
+			".filter(",
+			"    $1",
+			")"
+		],
+		"description": "Wstawia .filter()"
+	},
+		"Polars sort": {
+		"prefix": "src",
+		"body": [
+			".sort(",
+			"    $1",
+			")"
+		],
+		"description": "Wstawia .sort()"
+	},
+	"Polars group_by": {
+        "prefix": "gc",
+        "body": [
+            ".group_by([\"$1\"])"
+        ],
+        "description": "Wstawia .group_by()"
+    },
+	"Polars agg": {
+        "prefix": "agc",
+        "body": [
+            ".agg(",
+            "    $1",
+            ")"
+        ],
+        "description": "Wstawia .agg()"
+    },
+	"Polars replace": {
+        "prefix": "rc",
+        "body": [
+            ".replace($1)"
+        ],
+        "description": "Wstawia .replace()"
+    },
+	"Polars replace strict": {
+        "prefix": "rsc",
+        "body": [
+            ".replace_strict($1)"
+        ],
+        "description": "Wstawia .replace_strict()"
+    }
+}
